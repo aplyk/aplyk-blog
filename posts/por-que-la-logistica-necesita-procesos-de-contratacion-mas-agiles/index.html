@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <meta name="description" content="En logística, un muelle sin personal no es una pausa: es el primer eslabón de una cadena de retrasos."/>
+  <meta property="og:title" content="Contratación temporal en logística: más agilidad | Aplyk"/>
+  <meta property="og:description" content="En logística, un muelle sin personal no es una pausa: es el primer eslabón de una cadena de retrasos."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://aplyk.com/posts/por-que-la-logistica-necesita-procesos-de-contratacion-mas-agiles/"/>
+  <meta property="og:image" content="https://aplyk.com/posts/por-que-la-logistica-necesita-procesos-de-contratacion-mas-agiles/1/caratula_lkn.png"/>
+  <meta property="article:published_time" content="2026-12-10"/>
+<link rel="canonical" href="https://aplyk.com/posts/por-que-la-logistica-necesita-procesos-de-contratacion-mas-agiles/"/>
+
+  <title>Contratación temporal en logística: más agilidad | Aplyk</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: { 
+          colors: {
+            "primary": "#2a526f",
+            "primary-dark": "#1e3b50",
+            "accent-light": "#BCD2E2",
+            "accent": "#F28A3A",
+            "background-light": "#f9fafb",
+            "faq-bg": "#ebf3f8",
+          },
+          fontFamily: { "display": ["Manrope", "sans-serif"] },
+        },
+      },
+    }
+  </script>
+
+  <link rel="stylesheet" href="../../shared-components.css"/>
+  <link rel="stylesheet" href="/Resources/shared/footer.css">
+  <link rel="stylesheet" href="/Resources/shared/cookie-consent.css">
+
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    .post-content h2 {
+      font-size: 1.6rem; font-weight: 800; color: #2a526f;
+      margin-top: 2.5rem; margin-bottom: 1rem; line-height: 1.25;
+    }
+    .post-content h3 {
+      font-size: 1.2rem; font-weight: 700; color: #2a526f;
+      margin-top: 2rem; margin-bottom: 0.75rem;
+    }
+    .post-content p {
+      color: #475569; line-height: 1.8; margin-bottom: 1.25rem; font-size: 1.05rem;
+    }
+    .post-content ul, .post-content ol {
+      margin: 1rem 0 1.5rem 1.5rem; color: #475569;
+    }
+    .post-content li {
+      margin-bottom: 0.5rem; line-height: 1.7; font-size: 1.05rem;
+    }
+    .post-content ul li { list-style-type: disc; }
+    .post-content ol li { list-style-type: decimal; }
+    .post-content strong { color: #2a526f; font-weight: 700; }
+    .post-content a { color: #F28A3A; text-decoration: underline; }
+    .post-content a:hover { color: #d97529; }
+    .post-content blockquote {
+      border-left: 4px solid #F28A3A; padding: 1rem 1.5rem;
+      background: #fef7f0; border-radius: 0 8px 8px 0;
+      margin: 1.5rem 0; color: #2a526f; font-style: italic;
+    }
+    .post-content hr {
+      border: none; border-top: 1px solid #e2e8f0; margin: 2.5rem 0;
+    }
+    .callout {
+      background: #ebf3f8; border: 1px solid #BCD2E2;
+      border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.5rem 0;
+      display: flex; gap: 12px; align-items: flex-start;
+    }
+    .callout-icon { color: #2a526f; flex-shrink: 0; margin-top: 2px; }
+    .callout-text { color: #2a526f; font-size: 0.95rem; line-height: 1.65; }
+    .callout-text strong { color: #1e3b50; }
+
+    .article-image {
+      margin: 2.5rem 0;
+    }
+    .article-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(42, 82, 111, 0.10);
+    }
+
+    .sources {
+      border-top: 1px solid #e2e8f0;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+    }
+    .sources h2 {
+      font-size: 1rem !important;
+      font-weight: 700;
+      color: #94a3b8 !important;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-top: 0 !important;
+      margin-bottom: 0.75rem !important;
+    }
+    .sources ol {
+      margin: 0 0 0 1.25rem;
+      color: #94a3b8;
+    }
+    .sources li {
+      font-size: 0.85rem !important;
+      line-height: 1.6;
+      margin-bottom: 0.35rem;
+      color: #94a3b8;
+    }
+
+
+    /* Editorial article layout */
+    .article-shell { max-width: 1180px; margin: 0 auto; }
+    .article-hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(320px, .75fr); gap: 3rem; align-items: center; }
+    .article-hero-media { background: linear-gradient(145deg,#f8fafc,#eef4f8); border: 1px solid #e2e8f0; border-radius: 24px; padding: 14px; box-shadow: 0 18px 45px rgba(42,82,111,.10); }
+    .article-hero-media img { width:100%; height:auto; display:block; border-radius:16px; }
+    .article-layout { display:grid; grid-template-columns:minmax(0, 760px) minmax(240px, 300px); gap:4rem; align-items:start; }
+    .article-sidebar { position:sticky; top:96px; display:flex; flex-direction:column; gap:1rem; }
+    .article-side-card { background:#fff; border:1px solid #e2e8f0; border-radius:18px; padding:1.25rem; box-shadow:0 8px 24px rgba(42,82,111,.05); }
+    .article-side-card h3 { color:#2a526f; font-size:.95rem; font-weight:800; margin:0 0 .9rem; }
+    .article-toc { display:flex; flex-direction:column; gap:.7rem; }
+    .article-toc a { color:#64748b; font-size:.88rem; line-height:1.35; text-decoration:none; border-left:2px solid #e2e8f0; padding-left:.75rem; transition:.2s ease; }
+    .article-toc a:hover { color:#F28A3A; border-left-color:#F28A3A; }
+
+    .article-toc a.active {
+      color:#F28A3A;
+      border-left-color:#F28A3A;
+      font-weight:800;
+    }
+    .article-section { margin:0 0 2.6rem; padding-top:.25rem; scroll-margin-top:110px; }
+    .article-section h2 { position:relative; }
+    .article-section h2::before { content:""; display:block; width:42px; height:4px; background:#F28A3A; border-radius:999px; margin-bottom:.8rem; }
+    .article-section:nth-of-type(even) { background:#f8fbfd; border:1px solid #edf2f7; border-radius:18px; padding:1.4rem 1.5rem 1.1rem; }
+    .article-image { margin:2.2rem 0 2.8rem; }
+    .article-image--split { display:grid; grid-template-columns:minmax(0, 1fr); }
+    .article-image--wide { margin-left:-48px; margin-right:-48px; }
+    .article-conclusion { margin-top:3rem; padding:1.8rem; border-radius:18px; background:#fff7ef; border:1px solid #fde4cb; }
+    .article-conclusion h2 { margin-top:0 !important; }
+    .sources details { background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:1rem 1.1rem; }
+    .sources summary { cursor:pointer; color:#2a526f; font-weight:800; }
+    .sources ol { margin-top:1rem; }
+    .sidebar-cta { background:#2a526f; color:#fff; border:none; }
+    .sidebar-cta h3 { color:#fff; }
+    .sidebar-cta p { color:rgba(255,255,255,.72); font-size:.87rem; line-height:1.55; margin-bottom:1rem; }
+    .sidebar-cta a { display:inline-flex; align-items:center; gap:.35rem; background:#F28A3A; color:#fff; font-weight:800; font-size:.82rem; padding:.7rem 1rem; border-radius:10px; text-decoration:none; }
+    @media (max-width: 960px) {
+      .article-hero-grid { grid-template-columns:1fr; gap:2rem; }
+      .article-layout { grid-template-columns:1fr; gap:2rem; }
+      .article-sidebar { position:static; order:-1; display:grid; grid-template-columns:1fr 1fr; }
+      .article-image--wide { margin-left:0; margin-right:0; }
+    }
+    @media (max-width: 640px) {
+      .article-sidebar { grid-template-columns:1fr; }
+      .article-section:nth-of-type(even) { padding:1.15rem; }
+    }
+
+
+    /* Back to top */
+    .back-to-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      width: 46px;
+      height: 46px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      border-radius: 999px;
+      background: #2a526f;
+      color: #fff;
+      box-shadow: 0 10px 28px rgba(42, 82, 111, 0.22);
+      cursor: pointer;
+      z-index: 1000;
+      transition: transform .2s ease, background-color .2s ease, opacity .2s ease;
+    }
+    .back-to-top:hover {
+      background: #1e3b50;
+      transform: translateY(-2px);
+    }
+    .back-to-top:focus-visible {
+      outline: 3px solid rgba(242, 138, 58, .45);
+      outline-offset: 3px;
+    }
+    .back-to-top .material-symbols-outlined {
+      font-size: 24px;
+      line-height: 1;
+    }
+    @media (max-width: 640px) {
+      .back-to-top {
+        right: 16px;
+        bottom: 16px;
+        width: 44px;
+        height: 44px;
+      }
+    }
+
+
+    /* Related articles: text-only to keep the page lightweight */
+    .related-articles {
+      margin-top: 2.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid #e2e8f0;
+    }
+    .related-articles h2 {
+      font-size: 1.35rem !important;
+      font-weight: 800;
+      color: #2a526f !important;
+      margin: 0 0 1rem !important;
+    }
+    .related-articles ul {
+      margin: 0 !important;
+      padding: 0 !important;
+      display: grid;
+      gap: .7rem;
+      list-style: none;
+    }
+    .related-articles li {
+      margin: 0 !important;
+      list-style: none !important;
+    }
+    .related-articles a {
+      display: block;
+      padding: .8rem 1rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      background: #fff;
+      color: #2a526f;
+      font-weight: 700;
+      line-height: 1.45;
+      text-decoration: none;
+      transition: border-color .2s ease, color .2s ease, transform .2s ease;
+    }
+    .related-articles a:hover {
+      color: #F28A3A;
+      border-color: #F28A3A;
+      transform: translateY(-1px);
+    }
+
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Por qué la logística necesita procesos de contratación más ágiles",
+  "description": "En logística, un muelle sin personal no es una pausa: es el primer eslabón de una cadena de retrasos.",
+  "datePublished": "2026-12-10",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://aplyk.com/posts/por-que-la-logistica-necesita-procesos-de-contratacion-mas-agiles/"
+  },
+  "image": [
+    "https://aplyk.com/posts/por-que-la-logistica-necesita-procesos-de-contratacion-mas-agiles/1/caratula_lkn.png"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Aplyk",
+    "url": "https://aplyk.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aplyk",
+    "url": "https://aplyk.com"
+  }
+}
+  </script>
+</head>
+
+<body id="top" class="bg-background-light text-slate-900 font-display antialiased overflow-x-hidden">
+
+  <!-- BACK TO TOP -->
+  <button aria-label="Volver arriba" class="back-to-top" id="backToTop" type="button">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <!-- SHARED NAV -->
+  <div id="site-header"></div>
+
+  <!-- BREADCRUMB -->
+  <div class="bg-white border-b border-slate-100 px-6 lg:px-12 py-3">
+    <div class="article-shell flex items-center gap-2 text-sm text-slate-400">
+      <a href="/" class="hover:text-primary transition-colors">Inicio</a>
+      <span class="material-symbols-outlined" style="font-size:16px;">chevron_right</span>
+      <a href="/blog" class="hover:text-primary transition-colors">Blog</a>
+      <span class="material-symbols-outlined" style="font-size:16px;">chevron_right</span>
+      <span class="text-primary font-medium">Por qué la logística necesita procesos de contratación más ágiles</span>
+    </div>
+  </div>
+
+  <!-- HEADER DEL POST -->
+  <header class="bg-white border-b border-slate-100 px-6 lg:px-12 py-12">
+    <div class="article-shell article-hero-grid">
+      <div class="flex flex-col gap-5">
+      <div class="flex items-center gap-3">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-accent/15 text-accent">
+          Sector
+        </span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-primary leading-tight tracking-tight">
+         Por qué la logística necesita procesos de contratación más ágiles
+      </h1>
+      <p class="text-slate-500 text-lg leading-relaxed">
+         En logística, un muelle sin personal no es una pausa: es el primer eslabón de una cadena de retrasos. Con el 79% de las empresas del sector con dificultades para cubrir vacantes, la diferencia estará en cuánto se tarda y cuántos pasos exige incorporar a la persona adecuada.
+      </p>
+      <div class="flex flex-wrap items-center gap-4 text-sm text-slate-400 pt-2 border-t border-slate-100">
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined" style="font-size:16px;">Business</span>
+          Aplyk
+        </span>
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined" style="font-size:16px;">calendar_today</span>
+          10 Diciembre 2026
+        </span>
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined" style="font-size:16px;">schedule</span>
+          7 min lectura
+        </span>
+      </div>
+      </div>
+      <div class="article-hero-media">
+        <img src="./1/caratula_lkn.png" alt="Imagen principal del artículo" loading="eager"/>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  
+  
+<main class="article-shell px-6 xl:px-0 py-12">
+  <div class="article-layout">
+    <article class="post-content">
+
+<div class="article-intro"><p>Un muelle sin personal no es una pausa. Es una cadena de retrasos. Desde fuera parece silencio: las puertas abiertas, las carretillas quietas, la nave que debería sonar a motores y a film de paletizar. Pero fuera, con el motor al ralentí, hay un camión esperando para descargar y otro aparcando detrás, y cada uno arrastra una ventana de entrega que alguien prometió a un cliente.</p>
+<p>La logística española llega a la campaña de final de año con la demanda disparada y con una dificultad estructural para cubrirla: según ManpowerGroup, el 79% de las empresas logísticas del país reconoce problemas para encontrar el talento que necesita, cuatro puntos por encima de la media europea. Mi tesis es que el problema ya no es solo cuántas personas se contratan, sino cuánto se tarda y cuántos pasos exige hacerlo. Las empresas que acorten el camino entre la necesidad y el primer turno trabajado serán las que sostengan el servicio cuando todo el sector aprieta a la vez. Acortar el camino no significa saltarse controles: significa quitar esperas que nadie necesita.</p></div>
+
+<section class="article-section" id="section-1">
+<h2>La campaña de final de año concentra toda la presión</h2>
+<p>Randstad prevé que la campaña de Navidad, que abarca desde el Black Friday hasta las rebajas de enero, genere 588.365 contratos en España, un 9,1% más que en 2025. El transporte y la logística concentrarán 207.759 de ellos, solo por detrás de la hostelería, que suma 251.815. Entre los perfiles más demandados en logística figuran los mozos de almacén, los empaquetadores, los carretilleros y los conductores de reparto, además del personal de atención al cliente y gestión de incidencias, donde se valora el manejo de plataformas digitales. El pico también se nota en el consumo: según la información publicada por Andalucía Informa sobre la campaña de 2025, la semana del Black Friday supuso en el comercio electrónico un 59% más de ventas que la media semanal, y UNO Logística esperaba una media de entre cuatro y cinco millones de paquetes diarios.</p>
+<p>Lo que me interesa es la forma de esa curva: no sube despacio, salta. Y los saltos no se atienden con la plantilla de ayer, sino con personal temporal que hay que encontrar, verificar y colocar en cuestión de días. Cada trámite que añade una espera en ese tramo se paga en horas de camión parado. Hay un miedo muy concreto entre los responsables de operaciones: que la campaña llegue y el turno de la tarde se quede cojo. Es un miedo razonable, y los datos que siguen explican por qué. Pero también apuntan a que buena parte del riesgo está en el proceso, no solo en la falta absoluta de gente.</p>
+</section>
+
+<figure class="article-image article-image--split">
+  <img src="./1/caratula_lkn.png" alt="Ilustración del artículo Por qué la logística necesita procesos de contratación más ágiles — enfoque PLACER" loading="lazy"/>
+</figure>
+
+<section class="article-section" id="section-2">
+<h2>Un mercado donde faltan manos y también habilidades</h2>
+<p>El estudio Desajuste de Talento 2026 de ManpowerGroup sitúa en un 79% las empresas logísticas españolas que tienen dificultades para cubrir vacantes, frente al 75% en Europa y el 69% en el conjunto del mundo. En 2025, la cifra para logística, transporte y automoción fue del 84%, la más alta de todos los sectores analizados en España, según recoge The Objective. Entre las habilidades blandas más difíciles de encontrar a nivel nacional, el estudio señala la adaptabilidad y la disposición a aprender (45%), la comunicación y el trabajo en equipo (43%) y la profesionalidad y la ética del trabajo (42%). La respuesta empresarial sigue siendo, sobre todo, ofrecer más salario (29%) o más flexibilidad (28%); un 11% amplía el pool de talento y un 8% no toma ninguna medida. A ello se suma, según el Gran Libro de la Supply Chain en España, que el nivel retributivo y el encarecimiento de la vida como barrera para captar personal subió del 13,1% al 18,2%.</p>
+<p>Fíjate en esa respuesta: apenas algo más de una de cada diez empresas se plantea ampliar el pool. Es el dato que más me preocupa, porque pagar más y ser más flexible son medidas que compiten por las mismas personas. Y hay otro mensaje escondido en las habilidades que faltan: no son sobre todo técnicas, son de actitud y de trabajo en equipo, justo lo que un currículum no enseña y un buen turno sí. Mi lectura es que agilizar la contratación no consiste en leer más currículos para buscar personal, sino en observar antes el trabajo real: dar la oportunidad de demostrarlo en un turno concreto, con criterios claros de lo que se espera, y volver a llamar a quien funcionó.</p>
+</section>
+
+<section class="article-section" id="section-3">
+<h2>Lo que se pierde por la puerta de atrás: rotación y ausencias</h2>
+<p>El problema no termina al firmar. Según datos de Hays recogidos por The Objective, el 57% de los profesionales de la logística se siente desmotivado, el 47% no recibe formación y el 79% demanda flexibilidad horaria. Además, en declaraciones recogidas por el mismo medio, el presidente de la patronal logística UNO situó el absentismo en un 8%, con 103.000 personas que cada día no acuden a su puesto. El Gran Libro de la Supply Chain en España añade que la falta de compromiso y motivación en perfiles poco cualificados llega al 18,7% como barrera y la percepción de menor atractivo del sector, al 13,7%.</p>
+<p>Esto cambia cómo hay que mirar la agilidad. Contratar rápido a alguien que no aparece, o que se marcha pronto, no es ser ágil: es repetir el proceso con otro nombre. La velocidad solo vale si va acompañada de fiabilidad, y esto es especialmente cierto con trabajadores temporales de refuerzo, que llegan a una nave que no conocen y a un equipo que ya va a ritmo de campaña. En mi experiencia, la información más útil para decidir a quién volver a llamar no está en un currículum, sino en lo que pasó en los turnos anteriores: quién llegó, a qué hora, cómo trabajó y cómo se integró.</p>
+<p>Plataformas como Aplyk, por ejemplo, trabajan con ese principio: registran la jornada con control horario por GPS y recogen valoraciones tras cada turno, de modo que la empresa puede decidir con datos de comportamiento real a quién convocar de nuevo. No elimina el absentismo, pero convierte una intuición en un registro y permite construir un equipo de refuerzo más estable, justo lo que la rotación destruye. Y da algo de calma: saber de antemano con quién se cuenta es la mejor forma de dormir antes de un pico de pedidos.</p>
+</section>
+
+<figure class="article-image article-image--wide">
+  <img src="./2/caratula_lkn.png" alt="Ilustración del artículo Por qué la logística necesita procesos de contratación más ágiles — enfoque CONFORT" loading="lazy"/>
+</figure>
+
+<section class="article-section" id="section-4">
+<h2>Qué significa contratar con agilidad sin saltarse nada</h2>
+<p>Cuando hablo de agilidad no hablo de contratar a ciegas, sino de quitar esperas que no aportan control. Mi propuesta tiene cinco movimientos. Primero, mirar el calendario del año anterior y marcar las semanas en que el equipo se quedó corto: son las que volverán a repetirse. Segundo, definir con antelación el perfil de cada puesto (mozo de almacén, carretillero, conductor de reparto) con tres o cuatro criterios claros, para no reinventarlos en plena urgencia; eso es también selección de personal más rápida y más justa. Tercero, tener preparada la información de incorporación, para que el primer día no dependa de quién esté disponible. Cuarto, mantener una bolsa de personas que ya funcionaron y a las que se pueda llamar de nuevo. Quinto, medir cuántos días pasan desde que aparece la necesidad hasta que alguien ficha su primer turno; si no lo mides, no lo mejoras.</p>
+<p>Hay herramientas que ya acortan el último tramo. Aplyk, por ejemplo, empareja con IA a empresas y trabajadores verificados y confirma el turno en segundos, un ejemplo de lo que las plataformas modernas están haciendo de forma distinta. Pero el orden importa: primero el proceso claro, después la herramienta. Quien quiera contratar personal temporal sin sobresaltos necesita ambas cosas, y una contratación de personal bien ordenada se parece a una sensación que conoce quien trabaja en un almacén: el pitido verde del lector que confirma que cada caja va donde debe, y la certeza de que el resto de la jornada fluirá.</p>
+</section>
+
+<section class="article-conclusion" id="conclusion"><h2>Conclusión</h2><p>La logística no puede permitirse un muelle en pausa, y el calendario de final de año lo recuerda cada diciembre. Los datos dibujan una situación clara: demanda concentrada, un mercado en el que el 79% de las empresas tiene dificultades para cubrir vacantes y una respuesta que sigue apoyándose sobre todo en salario y flexibilidad, cuando solo algo más de una de cada diez amplía su pool de talento.</p>
+<p>Mi predicción: en los próximos años, la ventaja competitiva en logística no será quién consigue más gente en diciembre, sino quién tiene un proceso corto, claro y repetible para incorporar a la persona adecuada en el turno adecuado, y un equipo de refuerzo al que ya conoce. Es una opinión, no una certeza.</p>
+<p>Si diriges operaciones, te propongo un ejercicio: apunta cuántos días pasaron en la última campaña entre detectar el hueco y cubrirlo con alguien que trabajó su primer turno. Ese número, y los pasos que lo componen, son la mejor palanca que tienes.</p></section>
+
+<div class="sources"><details><summary>Fuentes y base documental</summary><ol><li><a href="https://www.manpowergroup.es/hubfs/06.05.2026_MPG_ndp_Casi%208%20de%20cada%2010%20empresas%20log%C3%ADsticas%20en%20Espa%C3%B1a%20no%20encuentra%20el%20talento/06.05.2026_MPG_ndp_Desajuste%20de%20Talento_Log%C3%ADstica%201.pdf" target="_blank" rel="noopener noreferrer">Estudio Desajuste de Talento 2026: Sector Logístico, ManpowerGroup España, 2026</a></li>
+<li><a href="https://diariodeavisos.elespanol.com/2026/12/trabajos-canarias-navidad-2026/" target="_blank" rel="noopener noreferrer">Canarias generará más de 47.500 contratos esta Navidad: estos son los trabajos más demandados, Diario de Avisos (con previsiones publicadas por Randstad), 2026-12-03</a></li>
+<li><a href="https://theobjective.com/economia/2025-10-20/trabajadores-sector-logistico-busca-activamente-cambiar-trabajo/" target="_blank" rel="noopener noreferrer">El 74% de los trabajadores del sector logístico busca activamente cambiar de trabajo, The Objective, 2025-10-20</a></li>
+<li><a href="https://andaluciainforma.eldiario.es/?p=19694" target="_blank" rel="noopener noreferrer">La escasez de trabajadores pone en riesgo el Black Friday y complica la entrega de millones de pedidos en toda España, Andalucía Informa, 2025-11-18</a></li></ol></details></div>
+
+<section class="related-articles" aria-labelledby="related-articles-title"><h2 id="related-articles-title">Artículos relacionados</h2><ul><li><a href="/posts/como-afecta-la-estacionalidad-a-la-contratacion-en-agricultura/">Cómo afecta la estacionalidad a la contratación en agricultura</a></li><li><a href="/posts/como-la-automatizacion-puede-reducir-los-retrasos-en-contratacion/">Cómo la automatización puede reducir los retrasos en contratación</a></li><li><a href="/posts/por-que-la-hosteleria-necesita-soluciones-de-contratacion-mas-rapidas/">Por qué la hostelería necesita soluciones de contratación más rápidas</a></li><li><a href="/posts/por-que-la-supervision-humana-sigue-siendo-necesaria-en-la-contratacion-con-ia/">Por qué la supervisión humana sigue siendo necesaria en la contratación con IA</a></li></ul></section>
+
+    </article>
+
+    <aside class="article-sidebar" aria-label="Navegación del artículo">
+      <div class="article-side-card">
+        <h3>En este artículo</h3>
+        <nav class="article-toc">
+          <a href="#section-1">La campaña de final de año concentra toda la presión</a>
+          <a href="#section-2">Un mercado donde faltan manos y también habilidades</a>
+          <a href="#section-3">Lo que se pierde por la puerta de atrás: rotación y ausencias</a>
+          <a href="#section-4">Qué significa contratar con agilidad sin saltarse nada</a>
+          <a href="#conclusion">Conclusión</a>
+        </nav>
+      </div>
+      <div class="article-side-card sidebar-cta">
+        <h3>Aplyk</h3>
+        <p>Gestión de personal temporal con tecnología, matching y control operativo en una sola plataforma.</p>
+        <a href="/?demo=1">Reservar una demo <span class="material-symbols-outlined" style="font-size:16px;">arrow_forward</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- CTA -->
+  <div class="mt-12 bg-primary rounded-2xl p-8 text-white text-center flex flex-col gap-4">
+    <h3 class="text-xl font-extrabold">¿Quieres ver la tecnología en acción?</h3>
+    <p class="text-white/70">Descubre cómo Aplyk automatiza la gestión de turnos, reduce los no-shows y cubre vacantes en minutos — no en días.</p>
+    <div>
+      <a href="/?demo=1" class="inline-flex items-center gap-2 bg-accent hover:bg-accent/90 text-white font-bold py-3 px-8 rounded-lg transition-all hover:-translate-y-0.5">
+        Reservar una demo
+        <span class="material-symbols-outlined" style="font-size:20px;">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- VOLVER AL BLOG -->
+  <div class="mt-10">
+    <a href="/blog" class="inline-flex items-center gap-2 text-primary font-semibold hover:text-accent transition-colors">
+      <span class="material-symbols-outlined" style="font-size:20px;">arrow_back</span>
+      Volver al blog
+    </a>
+  </div>
+
+</main>
+
+
+  <!-- SHARED FOOTER -->
+  <div id="shared-footer"></div>
+
+
+  <script>
+    // Back-to-top button: same behaviour as the main Aplyk landing page.
+    const backToTop = document.getElementById('backToTop');
+
+    if (backToTop) {
+      const toggleBackToTop = () => {
+        backToTop.style.display = window.scrollY > 480 ? 'flex' : 'none';
+      };
+
+      toggleBackToTop();
+      window.addEventListener('scroll', toggleBackToTop, { passive: true });
+
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+
+    // Article table of contents: highlight the section currently being read.
+    const tocLinks = Array.from(document.querySelectorAll('.article-toc a[href^="#"]'));
+    const tocSections = tocLinks
+      .map(link => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+
+    const setActiveTocLink = (sectionId) => {
+      tocLinks.forEach(link => {
+        const isActive = link.getAttribute('href') === `#${sectionId}`;
+        link.classList.toggle('active', isActive);
+
+        if (isActive) {
+          link.setAttribute('aria-current', 'true');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    };
+
+    if (tocLinks.length && tocSections.length) {
+      // Immediate feedback when a TOC item is clicked.
+      tocLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          const sectionId = link.getAttribute('href').slice(1);
+          setActiveTocLink(sectionId);
+        });
+      });
+
+      // Keep the TOC in sync while the reader scrolls.
+      const updateActiveTocFromScroll = () => {
+        const referenceLine = window.scrollY + Math.min(220, window.innerHeight * 0.30);
+        let currentSection = tocSections[0];
+
+        tocSections.forEach(section => {
+          if (section.offsetTop <= referenceLine) {
+            currentSection = section;
+          }
+        });
+
+        if (currentSection) {
+          setActiveTocLink(currentSection.id);
+        }
+      };
+
+      updateActiveTocFromScroll();
+      window.addEventListener('scroll', updateActiveTocFromScroll, { passive: true });
+      window.addEventListener('resize', updateActiveTocFromScroll);
+    }
+  </script>
+
+  <!-- components.js is retained because it loads the shared article header -->
+  <script src="../../components.js"></script>
+  <script src="/Resources/shared/footer.js"></script>
+
+  <script src="/Resources/shared/cookie-consent.js"></script>
+</body>
+</html>
