@@ -510,6 +510,18 @@
         console.info('[Aplyk early access] Accepted by', provider);
         status.textContent = '';
         const role = form.dataset.earlyForm;
+        // Record only provider-confirmed submissions with analytics consent.
+        try {
+          if ((role === 'company' || role === 'professional') &&
+              window.AplykCookieConsent?.get()?.analytics === true &&
+              typeof window.gtag === 'function') {
+            window.gtag('event', role === 'company' ? 'company_lead' : 'professional_lead', {
+              form_type: 'early_access'
+            });
+          }
+        } catch (analyticsError) {
+          console.warn('[Aplyk] Lead analytics unavailable', analyticsError);
+        }
         const text = modal.querySelector('[data-early-success-copy]');
         const dict = copy[getLang()];
         if (text) text.textContent = role === 'company' ? dict.successCompany : dict.successProfessional;

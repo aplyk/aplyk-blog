@@ -116,6 +116,15 @@ demoForm?.addEventListener('submit', async (event) => {
       return;
     }
     console.info('Aplyk demo submission accepted by', acceptedBy, 'ID:', requestId);
+    // Record a company lead only after the provider confirms acceptance.
+    try {
+      if (window.AplykCookieConsent?.get()?.analytics === true &&
+          typeof window.gtag === 'function') {
+        window.gtag('event', 'company_lead', { form_type: 'demo' });
+      }
+    } catch (analyticsError) {
+      console.warn('[Aplyk] Lead analytics unavailable', analyticsError);
+    }
     demoSaveLeadToCRM(
       document.getElementById('demo-name')?.value.trim() || '',
       document.getElementById('demo-company')?.value.trim() || '',
